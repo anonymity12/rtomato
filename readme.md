@@ -10,6 +10,8 @@ pomodoro_settings.json
 
 ## ALSO! saved to remote redis server:
 
+(note: you must have redis server running, and provide REDIS_URL in .env file)
+
 
 localhost:6379> get pomodoro:settings
 "{\"work_duration\":25,\"break_duration\":5,\"long_break_duration\":15,\"sessions_until_long_break\":4,\"timezone_offset\":28800}"
