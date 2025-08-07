@@ -1,0 +1,7 @@
+{
+  "work_duration": 25,
+  "break_duration": 5,
+  "long_break_duration": 15,
+  "sessions_until_long_break": 4,
+  "timezone_offset": 28800
+}
